@@ -10,14 +10,22 @@
   <link href="./styles.css" rel="stylesheet">
 </head>
 <body>
-
-
-
-
-
-
-
-
-  <script src="./scripts.js"></script>
+  <nav>
+  <img id="logo" src="./src/img/logo.png" alt="quicklist-logo">
+</nav>
+<main>
+  <div>
+    <button id="clear-all-btn">← Voltar</button>
+  </div>
+  <h1 id="list-title">Compras da semana</h1>
+  <div id="div-input">
+    <input id="new-item-input" type="text" placeholder="Adicione um novo item">
+    <button id="add-item-btn">Adicionar item</button>
+  </div>
+  <div id="list-content">
+    <ul id="items-list"></ul>
+  </div>
+</main>
+<script src="./scripts.js"></script>
 </body>
 </html>
